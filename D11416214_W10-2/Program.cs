@@ -1,0 +1,19 @@
+﻿namespace D11416214_W10_2
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Person p1 = new Person();
+            Console.WriteLine(p1.GetName());
+            Console.WriteLine(p1.GetData());
+            Console.WriteLine(p1.GetCard());
+
+            Student s1=new Student();
+            Console.WriteLine(s1.GetCard());
+            Console.WriteLine(s1.GetName());
+            Console.WriteLine(s1.GetData());
+        }
+    }
+    
+}
